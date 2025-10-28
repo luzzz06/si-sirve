@@ -1,0 +1,240 @@
+{% extends "base.html" %} 
+
+{% block title %}Animales{% endblock %}
+{% block titulo %}Animales Exóticos{% endblock %}
+
+
+{% block contenido %}
+<div class="text-center">
+  <h1>Los Animales Exoticos</h1>
+</div>
+<h2>¿Qué son los animales exóticos?</h2>
+<div class="col md-8">
+  <p style="font-size: 20px">
+    Los animales exóticos son como visitantes inesperados en un ecosistema:
+    especies que no pertenecen originalmente a ese lugar y que, por su aspecto o
+    comportamiento, suelen despertar asombro y curiosidad.
+  </p>
+
+  <h2>Características que los hacen únicos</h2>
+  <p >
+    Estos animales viven fuera de su hábitat natural, lo que los convierte en
+    raros o llamativos para quienes los observan. El término "exótico", según la
+    Real Academia Española, se refiere a algo que viene de tierras lejanas o
+    culturas poco conocidas.
+  </p>
+
+  <div class="col md-5">
+    <p >
+      Algunos animales exóticos son endémicos, lo que significa que solo existen
+      en una región específica del mundo. Otros han sido introducidos por
+      humanos en nuevos territorios, a veces por accidente y otras veces con
+      intención. Desde coloridos loros tropicales hasta reptiles de formas
+      sorprendentes, los animales exóticos nos recuerdan cuán diversa y
+      fascinante es la vida en nuestro planeta.
+    </p>
+  </div>
+  <h2>Ejemplos de animales exóticos</h2>
+  <h2>Animales Terrestres</h2>
+
+  <h3>1.Aye-Aye</h3>
+  <p style="font-size: 20px">
+    Originario de Madagascar, este primate nocturno tiene ojos grandes, orejas
+    de murciélago y un dedo largo y delgado que usa para sacar insectos de la
+    madera. Su aspecto inusual lo convierte en uno de los animales más extraños
+    del mundo
+  </p>
+  <div class="col md-6">
+    <img
+      src="{{ url_for('static', filename='img/peresoso2.webp') }}"
+      alt="imagen de un loris perezoso"
+    />
+  </div>
+
+  <h3>2.Musaraña elefante</h3>
+  <p>
+    Aunque su nombre sugiere parentesco con elefantes, es más cercana a los
+    topos. Tiene una nariz alargada y patas traseras fuertes que le permiten
+    moverse con rapidez. Vive en África y es difícil de observar
+  </p>
+  <div class="col-6">
+    <img
+      src="{{ url_for('static', filename='img/armadillo.webp') }}"
+      alt="imagen de un Armadillo rosado"
+    />
+  </div>
+
+  <div class="text-center">
+    <h2>Animales Acuáticos</h2>
+  </div>
+
+  <h3>1. Calamar vampiro</h3>
+  <p style="font-size: 20px">
+    Este habitante de las profundidades marinas tiene ojos rojos brillantes y
+    una membrana que parece una capa. A pesar de su nombre, no es un depredador
+    agresivo, sino que se alimenta de restos orgánicos
+  </p>
+  <div class="col md-6">
+    <img
+      src="{{ url_for('static', filename='img/narval.webp') }}"
+      alt="imagen de un Narval"
+    />
+  </div>
+
+  <h3>2. Pez mandarín</h3>
+  <p style="font-size: 20px">
+    Un tipo de pepino de mar que vive en el fondo oceánico. Tiene patas
+    parecidas a las de un cerdo y una apariencia gelatinosa. Es uno de los
+    animales más raros del océano
+  </p>
+  <div class="col md-6">
+    <img
+      src="{{ url_for('static', filename='img/pez_mandarin.webp') }}"
+      alt="imagen de un Pez mandarín"
+    />
+  </div>
+
+  <div class="text-center">
+    <h2>Animales Aéreos</h2>
+  </div>
+
+  <h3>1. Hoacín</h3>
+  <p style="font-size: 20px">
+    Ave sudamericana con cresta rojiza, cara azul y ojos rojos. Lo más curioso:
+    tiene un sistema digestivo similar al de las vacas, fermenta su comida en el
+    estómago. Los polluelos nacen con garras en las alas
+  </p>
+  <div class="col md-6">
+    <img
+      src="{{ url_for('static', filename='img/ave_paraíso.webp') }}"
+      alt="imagen de un Ave del paraíso"
+    />
+  </div>
+
+  <h3>2.Ave lira soberbia</h3>
+  <p style="font-size: 20px">
+    Originaria de Australia, esta ave puede imitar casi cualquier sonido: desde
+    otras aves hasta cámaras, alarmas o motosierras. Su cola en forma de lira la
+    hace visualmente espectacular
+  </p>
+  <div class="col md-6">
+    <img
+      src="{{ url_for('static', filename='img/kakapo.webp') }}"
+      alt="imagen de un Kakapo"
+    />
+  </div>
+
+  <h2>Ejemplos de animales Exoticos</h2>
+  <h2>Animales Terrestres</h2>
+  <h3>1.Canguro arborícola</h3>
+  <p style="font-size: 20px">.</p>
+  <div class="col md-6">
+    <img
+      src="{{ url_for('static', filename='img/descarga (2).webp') }}"
+      alt="imagen de un loris perezoso"
+    />
+  </div>
+
+  <h3>Tapir</h3>
+  <p style="font-size: 20px">
+    El tapir es un mamífero grande y herbívoro que habita en zonas boscosas de
+    américa del sur, américa central y el sudeste asiático. Se trata de una de
+    las familias más antiguas desde hace unos 55 millones de años, lo que lo
+    convierte en uno de los animales exóticos del mundo. Tiene una trompa muy
+    versátil y es un animal dócil y tranquilo. Se encuentra en peligro de
+    extinción, en especial en México, por la caza indiscriminada, el bajo
+    potencial reproductivo y la destrucción de su hábitat.
+  </p>
+  <div class="col-6">
+    <img
+      src="{{ url_for('static', filename='img/descarga (1).webp') }}"
+      alt="imagen de un Tapir"
+    />
+  </div>
+  <div class="text-center">
+    <h2>Animales Acuaticos</h2>
+  </div>
+  <h3>1.Dragones de mar</h3>
+  <p style="font-size: 20px">
+    El dragón de mar es un pez que habita en las aguas costeras de Australia y
+    Tasmania. Se caracteriza por su apariencia única, con apéndices que se
+    asemejan a hojas y algas, lo que le proporciona un camuflaje efectivo en su
+    entorno marino. A diferencia de otros peces, los dragones de mar no tienen
+    escamas y su cuerpo está cubierto por una piel suave y flexible. Estos
+    animales exóticos del mundo son parientes cercanos de los caballitos de mar
+    y las agujas de mar. Los dragones de mar machos son los encargados de llevar
+    los huevos en una bolsa especial hasta que eclosionan, lo que es una
+    característica inusual en el reino animal.
+  </p>
+  <div class="col md-6">
+    <img
+      src="{{ url_for('static', filename='img/dragon.webp') }}"
+      alt="imagen de un Dragones de mar"
+    />
+  </div>
+
+  <h3>2.Caulophryne jordani</h3>
+  <p style="font-size: 20px">
+    Estos animales exóticos forman parte del género de los peces abisales, que
+    habitan en las zonas más profundas y recónditas de los océanos de todo el
+    mundo y apenas se tiene información clara de su comportamiento y vida. Tiene
+    un pequeño órgano luminoso con el que atrae a sus presas. Las dificultades
+    que tienen para encontrar pareja en la oscuridad hace que las hembras, de
+    gran tamaño, se conviertan en hospedadoras del macho que entra dentro de su
+    cuerpo como un parásito y la mantiene fecundada de por vida.
+  </p>
+  <div class="col md-6">
+    <img
+      src="{{ url_for('static', filename='img/pez_fellote.webp') }}"
+      alt="imagen de un Dragones de mar"
+    />
+  </div>
+  <div class="text-center">
+    <h2>Animales Aereos</h2>
+  </div>
+  <h3>1.Quetzal</h3>
+  <p style="font-size: 20px">
+    El quetzal es un ave emblemática de Guatemala, conocida por su hermoso
+    plumaje verde iridiscente y su importancia cultural en Mesoamérica.
+    Características Físicas El quetzal, cuyo nombre científico es Pharomachrus
+    mocinno, es un ave de tamaño mediano que mide entre 36 y 40 centímetros de
+    largo, sin incluir su distintiva cola, que puede alcanzar hasta 65
+    centímetros. El macho presenta un plumaje verde brillante con reflejos
+    dorados y un pecho de color rojo carmesí, mientras que la hembra tiene un
+    plumaje más sobrio, generalmente verde y marrón.
+  </p>
+  <div class="col md-6">
+    <img
+      src="{{ url_for('static', filename='img/descarga.webp') }}"
+      alt="imagen de un Quetzal"
+    />
+  </div>
+
+  <h3>guacamayo jacinto</h3>
+  <p style="font-size: 20px">
+    El guacamayo jacinto, también conocido como guacamayo azul, de nombre
+    científico Anodorhynchus hyacinthinus, es un ave psitaciforme, emparentado
+    con los loros. Actualmente, está en peligro de extinción. Se estima que
+    quedan unos 3.000 ejemplares. Su tamaño le hace ser uno de los guacamayos
+    más grandes del mundo, ya que puede alcanzar fácilmente los 100 centímetros
+    de longitud (de la cabeza a la cola). Lo normal es que lleguen a los 70
+    centímetros; además con un peso de entre un kilo y medio y kilo setecientos.
+  </p>
+  <div class="col md-6">
+    <img
+      src="{{ url_for('static', filename='img/OIP (3).webp') }}"
+      alt="imagen de un guacamayo jacinto"
+    />
+  </div>
+
+  {% endblock %}
+
+
+    <footer class="bg-dark text-white text-center py-4 mt-auto">
+    <h3 class="mb-1">Ubiarco Montes Maria Luz</h3>
+    <h4 class="mb-1">3-D</h4>
+    <h5 class="mb-1">Estudiante del Cetis61</h5>
+    <h6 class="mb-0">15 años</h6>
+  </footer>
+                
+</div>

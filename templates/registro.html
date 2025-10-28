@@ -1,0 +1,105 @@
+{% extends "base.html" %}
+{% block title %}Registro{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+  <div class="card shadow p-4 rounded-4">
+    <h2 class="text-center mb-4"> Registratre</h2>
+
+    <!-- Mostrar mensajes flash -->
+    {% with messages = get_flashed_messages() %}
+      {% if messages %}
+        <div class="alert alert-info">
+          {{ messages[0] }}
+        </div>
+      {% endif %}
+    {% endwith %}
+
+    
+    <form action="{{ url_for('registrame') }}" method="POST">
+
+      <!-- Nombre completo -->
+      <div class="mb-3">
+        <label for="nombreCompleto" class="form-label fw-semibold">Nombre completo:</label>
+        <input type="text" class="form-control rounded-4" name="nombreCompleto" id="nombreCompleto"
+               placeholder="Ej. luz ubiarco"
+               value="{{ request.form.get('nombreCompleto', '') }}" required>
+      </div>
+
+      <!-- Email -->
+      <div class="mb-3">
+        <label for="email" class="form-label fw-semibold">Correo electrónico:</label>
+        <input type="email" class="form-control rounded-4" name="email" id="email"
+               placeholder="Ej. luzz@email.com"
+               value="{{ request.form.get('email', '') }}" required>
+      </div>
+
+      <!-- Contraseña -->
+      <div class="mb-3">
+        <label for="password" class="form-label fw-semibold">Contraseña:</label>
+        <input type="password" class="form-control rounded-4" name="password" id="password" required>
+      </div>
+
+      <!-- Confirmar contraseña -->
+      <div class="mb-3">
+        <label for="confirmPassword" class="form-label fw-semibold">Confirmar contraseña:</label>
+        <input type="password" class="form-control rounded-4" name="confirmPassword" id="confirmPassword" required>
+      </div>
+
+      <!-- Fecha de nacimiento -->
+      <div class="mb-3">
+        <label for="fechaNacimiento" class="form-label fw-semibold">Fecha de nacimiento:</label>
+        <input type="date" class="form-control rounded-4" name="fechaNacimiento" id="fechaNacimiento"
+               value="{{ request.form.get('fechaNacimiento', '') }}">
+      </div>
+
+      <!-- Género -->
+      <div class="mb-4">
+        <label for="genero" class="form-label fw-semibold">Género:</label>
+        <select class="form-select rounded-4"
+                name="genero"
+                id="genero"
+                aria-describedby="generoHelp"
+                required>
+          <option value="">Selecciona una opción</option>
+          <option value="femenino" {% if request.form.get('genero', '') == 'femenino' %}selected{% endif %}>Femenino</option>
+          <option value="masculino" {% if request.form.get('genero', '') == 'masculino' %}selected{% endif %}>Masculino</option>
+          <option value="otro" {% if request.form.get('genero', '') == 'otro' %}selected{% endif %}>Otro</option>
+        </select>
+        <div id="generoHelp" class="form-text">
+          Selecciona el género con el que te identifiques.
+        </div>
+      </div>
+
+      <!-- Biografía -->
+      <div class="mb-4">
+        <label for="biografia" class="form-label fw-semibold">Biografía:</label>
+        <textarea class="form-control rounded-4" name="biografia" id="biografia" rows="3"
+                  placeholder="Cuéntanos algo sobre ti...">{{ request.form.get('biografia', '') }}</textarea>
+      </div>
+
+      <!-- Checkboxes -->
+      <div class="form-check mb-3">
+        <input class="form-check-input" type="checkbox" name="checkNotificaciones" id="checkNotificaciones"
+               {% if request.form.get('checkNotificaciones') %}checked{% endif %}>
+        <label class="form-check-label" for="checkNotificaciones">
+          Deseo recibir notificaciones por correo electrónico
+        </label>
+      </div>
+
+      <div class="form-check mb-4">
+        <input class="form-check-input" type="checkbox" name="checkTerminos" id="checkTerminos" required
+               {% if request.form.get('checkTerminos') %}checked{% endif %}>
+        <label class="form-check-label" for="checkTerminos">
+          Acepto los términos y condiciones
+        </label>
+      </div>
+
+      <!-- Botón -->
+      <div class="d-grid">
+        <button type="submit" class="btn btn-primary btn-lg rounded-4">Registrarme</button>
+      </div>
+    </form>
+  </div>
+</div>
+{% endblock %}
